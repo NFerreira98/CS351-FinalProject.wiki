@@ -1,0 +1,1 @@
+Demonstration of user adding different products to cart
